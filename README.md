@@ -1,0 +1,2 @@
+In this project, user can track and an electric vehicle charging station and book a slot accordingly using the STROM application. User needs to create an account on the app to avail the services provided by it .The application displays a list of available EV charging nearby as well as at your desired location. For this the user needs to allow the access to their location.
+Access to electric vehicle (EV) charging stations will affect EV adoption rates, use decisions, electrified mile shares, petroleum demand, and power consumption across times of day.
